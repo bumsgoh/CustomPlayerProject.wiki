@@ -68,6 +68,10 @@ PAT -> PMT -> PES(elementary stream)
 
 위와 같은 관계이다.
 
+| 8 bits | 1 bit | 1 bit | 1 bit    | 13 bits | 2 bits | 2 bits | 4 bits    | AF   | Payload |
+| ------ | ----- | ----- | -------- | ------- | ------ | ------ | --------- | ---- | ------- |
+| sync   | Error | PUSI  | priority | PID     | TSC    | AF con | Con Count |      |         |
+
 
 
 자연스러운 재생을 위해서는 각 TS 파일이 I frame을 포함해야 한다. 관련 미디어 규격은 애플문서를 참고하면된다. 
