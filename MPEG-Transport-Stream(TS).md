@@ -38,7 +38,7 @@ PAT -> PMT -> PES(elementary stream)
 | Packet start code | stream ID | PES length | Length >= 3        | 0xff           |      |
 
 
-
+<img src = "https://user-images.githubusercontent.com/34180216/57904780-2fea3980-78af-11e9-885b-8f5e7848f9fd.png">
 Packet code 는 0x000001 이며 스트림의 시작부를 알리는 용도이다. 
 
 Stream id 는 해당 ES 가 비디오인지 오디오인지를 알려준다. 
@@ -54,6 +54,5 @@ PES length는 해당 PES의 길이를 의미한다.
 자연스러운 재생을 위해서는 각 TS 파일이 I frame을 포함해야 한다. 관련 미디어 규격은 애플문서를 참고하면된다. 
 
 재생 분량은 애플에서는 10초로 권고하고 있으며 이 분량이 짧아지면 추가적인 네트워킹이 많이 일어나게 되고 데이터 크기도 커지게된다 그러나 분량이 길어지면 재생중인 데이터와 앞으로 재생할 데이터사이의 간격이 커지므로 뒤늦게 재생이 가능하다. 
-
 
 
