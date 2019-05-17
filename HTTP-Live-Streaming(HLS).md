@@ -42,42 +42,6 @@ gear4/prog_index.m3u8
 
 
 
-## MPEG-2 TS (Transport Stream)
-
-MPEG-2 TS는 MPEG-2 Part 1, Systems (ISO/IEC 13818-1 또는 ITU-T H.222.0) 비디오,오디오 등의 정보를 저장하거나 전송하기 위한 규격이며 MPEG-2 의 Elementary Stream을 패킷으로 만들때 여러 정보를 같이 포함할 수 있게해주는 컨테이너이다.  
-
-TS packet의 크기는 188 바이트로 항상 고정되어 있고 더 큰 데이터는 쪼개지게 된다. 
-
- TS에서 말하는 프로그램이란?
-
-- Elementary Stream의 집합으로 비디오와 오디오가 포함된 각 채널을 의미한다.
-
-
-
-Payload
-
-| 페이로드 데이터                    | 설명                                                         |
-| ---------------------------------- | ------------------------------------------------------------ |
-| Packetized Elementary Stream (PES) | 네트워크 전송을 위한 패킷의 크기로 나누어진 Elementary Stream이다. 분할된 첫 조각을 포함하는 패킷에는 PES 헤더라는 정보가 포함되어 전송되며 이후에는 분할된 데이터만 포함된다. |
-| Program Association Table (PAT)    | 프로그램의 번호와 Program Map Table을 담고 있는 패킷의 Packet Identifier(PID) 간의 연결 관계를 담고 있다. |
-| Program Map Table (PMT)            | 프로그램의 Elementary Stream을 담은 패킷에 대한 연결 정보를 담고 있다. |
-| Conditional Access Table (CAT)     | 허가된 사용자만 해당 프로그램을 재생할 수 있게 하는 정보를 담고 있다. Scrambling을 사용할 경우 반드시 있어야 한다. |
-| Network Information Table (NIT)    | 반드시 구현해야 하는 사항은 아니고, 내용 역시 사용자 임의대로 구성할 수 있다. |
-
-PAT -> PMT -> PES(elementary stream)
-
-위와 같은 관계이다.
-
-| 8 bits | 1 bit | 1 bit | 1 bit    | 13 bits | 2 bits | 2 bits | 4 bits    | AF   | Payload |
-| ------ | ----- | ----- | -------- | ------- | ------ | ------ | --------- | ---- | ------- |
-| sync   | Error | PUSI  | priority | PID     | TSC    | AF con | Con Count |      |         |
-
-
-
-자연스러운 재생을 위해서는 각 TS 파일이 I frame을 포함해야 한다. 관련 미디어 규격은 애플문서를 참고하면된다. 
-
-재생 분량은 애플에서는 10초로 권고하고 있으며 이 분량이 짧아지면 추가적인 네트워킹이 많이 일어나게 되고 데이터 크기도 커지게된다 그러나 분량이 길어지면 재생중인 데이터와 앞으로 재생할 데이터사이의 간격이 커지므로 뒤늦게 재생이 가능하다. 
-
 
 
 ## Adaptive Bitrate Streaming
