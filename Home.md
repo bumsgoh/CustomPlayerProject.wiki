@@ -1,7 +1,7 @@
 ### 동영상 기본지식
 
 - Swift 관련
-  - Unmanaged https://github.com/bumsgoh/CustomPlayerProject/wiki/Unmanaged
+  - [Unmanaged](https://github.com/bumsgoh/CustomPlayerProject/wiki/Unmanaged)
   - VideoToolbox
 - 동영상 스트림 관련
   - I-/B-/P- Frame
