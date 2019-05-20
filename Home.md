@@ -16,11 +16,9 @@
   - ADTS
 
 - [MPEG TS (Transport Stream)](https://github.com/bumsgoh/CustomPlayerProject/wiki/MPEG-Transport-Stream(TS))
-  - M3U8
-  - TS
-
+ 
+- M3U8
 ### 프로토콜
 
 - [HLS (HTTP Live Streaming)](https://github.com/bumsgoh/CustomPlayerProject/wiki/HTTP-Live-Streaming(HLS))
-  - [MPEG TS (Transport Stream)](https://github.com/bumsgoh/CustomPlayerProject/wiki/MPEG-Transport-Stream(TS))
-  - M3U8
+ 
