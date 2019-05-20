@@ -4,7 +4,7 @@
   - [Unmanaged](https://github.com/bumsgoh/CustomPlayerProject/wiki/Unmanaged)
   - [VideoToolbox](https://github.com/bumsgoh/CustomPlayerProject/wiki/VideoToolbox)
 - 동영상 스트림 관련
-  - I-/B-/P- Frame
+  - [GOP(Group Of Picture)](https://github.com/bumsgoh/CustomPlayerProject/wiki/GOP(Group-Of-Pictures))
   - [NALU(Network Abstraction Layer Units)](https://github.com/bumsgoh/CustomPlayerProject/wiki/NAL-Units,-AVCC)
 
 ### 포맷과 코덱
