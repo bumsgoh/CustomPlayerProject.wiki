@@ -7,6 +7,7 @@
 - 동영상 스트림 관련
   - [GOP(Group Of Picture)](https://github.com/bumsgoh/CustomPlayerProject/wiki/GOP(Group-Of-Pictures))
   - [NALU(Network Abstraction Layer Units)](https://github.com/bumsgoh/CustomPlayerProject/wiki/NAL-Units,-AVCC)
+  - [NALU(Network Abstraction Layer Units) Advanced](https://github.com/bumsgoh/CustomPlayerProject/wiki/NAL-Units,-AVCC)
 
 ### 포맷과 코덱
 
